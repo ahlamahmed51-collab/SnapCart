@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://snap-cart-seven.vercel.app/sitemap.xml
